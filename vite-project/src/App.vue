@@ -2,6 +2,6 @@
 </script>
 
 <template>
-   <h1>Hello ITECC6!</h1>
+   <h1>Hello im jezalyn!</h1>
 </template>
 
